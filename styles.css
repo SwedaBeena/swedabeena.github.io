@@ -15,3 +15,4 @@
 .mini-steps i.on{background:var(--teal)}
 .mini-pin{position:absolute;right:13%;bottom:22px;padding:6px 10px;border-radius:7px;background:var(--navy);color:var(--teal);font-size:10px;font-weight:800;letter-spacing:.09em;box-shadow:0 8px 16px #0b213055}
 .mini-card.gold{background:linear-gradient(140deg,#54420f,#a9832f)}
+.mini-card.blue{background:linear-gradient(140deg,#0f3550,#2e6f8f)}
