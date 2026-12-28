@@ -3,3 +3,15 @@
 @media(max-width:920px){.hero-inner{gap:30px}.skill-grid{grid-template-columns:repeat(2,1fr)}.facts strong{font-size:1.42rem}.case-grid{grid-template-columns:repeat(2,1fr)}.case-card:last-child{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr}.case-card:last-child .case-art{height:100%;min-height:175px}.contact{margin-inline:28px}.hero h1{font-size:clamp(2.6rem,5.4vw,4.5rem)}}
 @media(max-width:660px){.wrap{padding-inline:18px}.bar{height:auto;padding:14px 18px;display:block}.bar nav{gap:18px;overflow-x:auto;padding-top:14px;white-space:nowrap;font-size:.83rem}.nav-contact{border:0;padding:0}.hero{padding:45px 0}.hero-inner{padding:0 18px;grid-template-columns:1fr;gap:30px}.hero h1{font-size:3rem;margin:17px 0}.intro{font-size:1rem;line-height:1.65}.hero-art{max-width:460px}.facts{grid-template-columns:repeat(2,1fr);gap:18px;padding-block:25px}.facts div{border:0;padding-left:0}.facts strong{font-size:1.55rem}.section{padding-block:42px}.timeline-item{grid-template-columns:1fr;gap:10px;padding-block:22px}.year br{display:none}.year span{margin-left:7px}.skill-grid,.case-grid,.roadmap,.demo-layout{grid-template-columns:1fr}.skill-grid article{min-height:0;padding:20px}.skill-icon{margin-bottom:12px}.case-card:last-child{grid-column:auto;display:block}.case-card:last-child .case-art{height:175px}.demo-layout{padding-block:40px;gap:20px}.demo-card{padding:14px}.contact{margin-inline:18px;padding:25px;display:block;margin-bottom:20px}.contact .button{margin-top:20px}.footer{padding-block:18px}.art-body{padding-inline:18px}.orbit.left{left:5%}.orbit.right{right:4%}.orbit.lower{right:10%}.micro{line-height:1.6}.hero h1 br{display:none}.case-grid{gap:18px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+/* portfolio additions: TMS merchant onboarding, POS delivery app, Sigma loyalty */
+.mini-approved{display:inline-block;margin-top:9px;padding:4px 10px;border-radius:20px;background:var(--mint);color:#14795d;font-size:10px;font-weight:800;letter-spacing:.06em;border:1px solid #9ed3c2}
+.mini-docs{position:absolute;right:12%;bottom:18px;transform:rotate(7deg)}
+.mini-docs i{display:block;width:54px;height:38px;background:#fff;border:1px solid #b9cbc9;border-radius:5px;box-shadow:0 5px 12px #1c443524;margin-top:6px}
+.mini-docs i:first-child{transform:rotate(-5deg)}
+.mini-phone{width:130px;height:150px;background:#f9ffff;border:1px solid #99bab5;border-radius:16px;padding:12px;box-shadow:0 12px 22px #164a3c1f;transform:translateX(-8px)}
+.mini-phone .mini-top{display:block;font-size:10px;font-weight:800;color:#14795d;letter-spacing:.05em}
+.mini-steps{display:flex;gap:5px;margin:9px 0 11px}
+.mini-steps i{flex:1;height:5px;border-radius:3px;background:#d5e6e2}
+.mini-steps i.on{background:var(--teal)}
+.mini-pin{position:absolute;right:13%;bottom:22px;padding:6px 10px;border-radius:7px;background:var(--navy);color:var(--teal);font-size:10px;font-weight:800;letter-spacing:.09em;box-shadow:0 8px 16px #0b213055}
+.mini-card.gold{background:linear-gradient(140deg,#54420f,#a9832f)}
